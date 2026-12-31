@@ -30,7 +30,6 @@
 - ページの中の「この例をコピー」を押すと、例を編集画面に貼り付けて試せる
 - `HELP` は予約語なので、変数名には使えない
 
-原稿は `help/` の `.md` で、そのままでも読めます: [はじめに](help/1-basics.md) / [変数と計算](help/2-expressions.md) / [制御構文](help/3-control.md) / [画面](help/4-screen.md) / [音](help/5-sound.md) / [入力](help/6-input.md) / [データファイル](help/7-savedata.md) / [関数](help/8-functions.md) / [コマンド](help/9-commands.md) / [テクニック](help/a-techniques.md)
 
 
 
