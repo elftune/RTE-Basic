@@ -2,6 +2,7 @@
 
 - This is a personal project. I am not accepting issues or pull requests at this time.
 - これは個人開発プロジェクトのため、現時点ではIssueやプルリクエストは受け付けていません。
+- 本ソフトウェアを使用したことにより発生した(する)いかなる損害・損失等について、作者は一切の責任を負いませんのでご了承ください。
  
 # RTE-Basic
 
