@@ -5,13 +5,12 @@
 - 本ソフトウェアを使用したことにより発生した(する)いかなる損害・損失等について、作者は一切の責任を負いませんのでご了承ください。
 - BASIC言語自体のソースファイルは配布しておりません。
 
-## Notice2
+## Notice 2
 なにかのソース(ベーマガとか)をコピペしてもまず一発で動くものないと思いますが、テキストだけで動作するものは動く（動かせる）可能性が高いと思います。
 その中でも、明らかに注意しないといけない点を以下に示します。
 
 - `CONSOLE 0, 25, 0, 0` は消す。別ウィンドウで実行させる仕様なのでこれは実装していません。
 - `FOR I=1 TO 100:NEXT` みたいに時間調整のために入れている部分はほぼ無意味です（速すぎて）。`WAIT 0.01`とかの待ち時間を入れてみてください。
-- `ON ERROR` など、例外処理はありません。
  
 # RTE-Basic
 
@@ -39,7 +38,7 @@ RTE-Basic は [MIT License](LICENSE) で公開しています。`samples/` の�
 Copyright (c) 2026 CUZ/elftune
 
 ### サードパーティーのソフトウェア
-アプリ本体は、.NET（MIT License、Copyright (c) .NET Foundation and Contributors）とWindowsの機能だけで動き、ほかのライブラリは使っていません。フォント（ＭＳ ゴシックなど）は、Windowsに入っているものを使い、同梱していません。
+アプリ本体は、.NET（MIT License、Copyright (c) .NET Foundation and Contributors）とWindowsの機能だけで動き、ほかのライブラリは使っていません。フォント（ＭＳ ゴシックなど）は、Windowsに入っているものを使い、同梱していません。ただし、`WIDTH 80,25,8` などで表示する8x8ドットの英数字と記号は、[font8x8](https://github.com/dhepper/font8x8)(Daniel Hepper、パブリックドメイン)の `font8x8_basic` の字形を内蔵しています(「\」は円記号に変更)。
 
 次のパッケージは、`tests/` の単体テストだけで使います。アプリには含まれません。
 
